@@ -1,0 +1,57 @@
+[
+  {
+    "question": "When is the Atlas release scheduled?",
+    "route": "answer",
+    "reason": "A complete sentence covers all content terms.",
+    "evidence": [
+      {
+        "source": "launch.md",
+        "page": 1,
+        "sentence": 1,
+        "text": "The Atlas release is scheduled for 18 March.",
+        "coverage": 1.0
+      }
+    ],
+    "answer": "The Atlas release is scheduled for 18 March."
+  },
+  {
+    "question": "When is the Atlas budget approved?",
+    "route": "retrieve_more",
+    "reason": "Only some query terms are supported. Add sources or rephrase.",
+    "evidence": [
+      {
+        "source": "launch.md",
+        "page": 1,
+        "sentence": 1,
+        "text": "The Atlas release is scheduled for 18 March.",
+        "coverage": 0.3333333333333333
+      },
+      {
+        "source": "launch.md",
+        "page": 1,
+        "sentence": 3,
+        "text": "The team will publish the Atlas release notes after approval.",
+        "coverage": 0.3333333333333333
+      },
+      {
+        "source": "launch.md",
+        "page": 1,
+        "sentence": 2,
+        "text": "Mina must finish the Atlas accessibility review by 14 March.",
+        "coverage": 0.3333333333333333
+      }
+    ]
+  },
+  {
+    "question": "Tell me more",
+    "route": "clarify",
+    "reason": "Please name a topic or specify the fact you need.",
+    "evidence": []
+  },
+  {
+    "question": "What is the parking fee?",
+    "route": "decline",
+    "reason": "No matching evidence in the indexed text.",
+    "evidence": []
+  }
+]
