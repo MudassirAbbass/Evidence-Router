@@ -1,0 +1,54 @@
+{
+  "metrics": {
+    "Questions": 3,
+    "Answer": 1,
+    "Sources": 24
+  },
+  "columns": [
+    "Question",
+    "Route",
+    "Top source",
+    "Score",
+    "Margin"
+  ],
+  "rows": [
+    [
+      "Which NFL team represented the AFC at Super Bowl 50?",
+      "Answer",
+      "Super Bowl 50",
+      0.69,
+      0.548
+    ],
+    [
+      "What is tomorrow’s stock price?",
+      "Decline",
+      "1973 oil crisis",
+      0.169,
+      0.012
+    ],
+    [
+      "Who?",
+      "Clarify",
+      "Nikola Tesla",
+      0.173,
+      0.046
+    ]
+  ],
+  "chart": [
+    0.6899158642683674,
+    0.16881403526403377,
+    0.17274479975106372
+  ],
+  "caption": "Top passage similarity per question",
+  "note": "Search covers the first paragraph of 24 SQuAD articles. A retrieved quotation is a candidate for review. Similarity cannot establish factual support.",
+  "source": "SQuAD 1.1",
+  "model": "MiniLM L6 · int8",
+  "parameter": 0.5,
+  "query": "Which NFL team represented the AFC at Super Bowl 50?\nWhat is tomorrow’s stock price?\nWho?",
+  "elapsed_ms": 2664,
+  "assets": {
+    "model.onnx": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1",
+    "squad.json": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+    "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+  }
+}
